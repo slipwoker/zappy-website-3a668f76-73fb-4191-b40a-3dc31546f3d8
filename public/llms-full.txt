@@ -134,10 +134,6 @@ Description: גלי תכשיטים בעבודת יד יוקרתיים שנוצר
 
 
 
-# אביב כבר בפתח
-
-
-### ואנחנו מוכנות !
 
 
 
@@ -147,24 +143,7 @@ Description: גלי תכשיטים בעבודת יד יוקרתיים שנוצר
 
 ## מוצרים מומלצים
 
-רב מכר  חדש  מבצע  מומלץ
 
-
-### טסט של עידו
-
-פה יהיה תיאור ארוך יותר
-₪99.00
-
-הוסף לעגלה       רב מכר
-
-
-### עגיל Bold Gold Hoops
-
-החל מ ₪89.00
-
-הוסף לעגלה
-### עגיל Corona
-₪79.00    הוסף לעגלה
 
 צפה בכל המוצרים
 
@@ -177,8 +156,6 @@ Description: גלי תכשיטים בעבודת יד יוקרתיים שנוצר
 
 ## קנו לפי קטגוריה
 
-
-טוען מוצרים...
 
 
 
@@ -334,7 +311,7 @@ Description: גלי תכשיטים בעבודת יד יוקרתיים שנוצר
 
 
 
-&times;
+
 
 
 
@@ -505,8 +482,6 @@ Description: המוצרים שלנו - Shailiro by Tania Avigail
 
 
 
-טוען מוצרים...
-
 
 
 
@@ -611,7 +586,7 @@ Description: המוצרים שלנו - Shailiro by Tania Avigail
 
 
 
-&times;
+
 
 
 
@@ -1037,7 +1012,7 @@ Description: הזמיני תכשיטים בעבודת יד לכלות ולאיר
 
 
 
-&times;
+
 
 
 
@@ -1415,7 +1390,7 @@ Description: טניה אביגיל יוצרת תכשיטים בעבודת יד �
 
 
 
-&times;
+
 
 
 
@@ -1668,7 +1643,7 @@ Description: עגלת הקניות שלך
 
 
 
-&times;
+
 
 
 
@@ -2107,7 +2082,7 @@ Description: תשלום
 
 
 
-&times;
+
 
 
 
@@ -2367,7 +2342,7 @@ Description: התחברות לקוחות
 
 
 
-&times;
+
 
 
 
@@ -2782,7 +2757,7 @@ Description: החשבון שלי
 
 
 
-&times;
+
 
 
 
@@ -3059,7 +3034,7 @@ Description: תודה על ההזמנה
 
 
 
-&times;
+
 
 
 
@@ -3365,7 +3340,7 @@ Shailiro by Tania Avigail מחויבת לשביעות רצון לקוחותיה.
 
 
 
-&times;
+
 
 
 
@@ -3620,7 +3595,7 @@ Description: פרטי המוצר - Shailiro by Tania Avigail
 
 
 
-&times;
+
 
 
 
@@ -3793,8 +3768,6 @@ Description: מוצרים - Shailiro by Tania Avigail
 
 
 
-טוען מוצרים...
-
 
 
 
@@ -3899,7 +3872,7 @@ Description: מוצרים - Shailiro by Tania Avigail
 
 
 
-&times;
+
 
 
 
@@ -4219,7 +4192,7 @@ Shailiro by Tania Avigail ("החברה", "אנו", "שלנו") מחויבת לה
 
 
 
-&times;
+
 
 
 
@@ -4548,7 +4521,7 @@ Shailiro by Tania Avigail מחויבת להנגיש את השירותים לכל
 
 
 
-&times;
+
 
 
 
@@ -4945,7 +4918,7 @@ Shailiro by Tania Avigail מספקת תכשיטים ואביזרי אופנה ד
 
 
 
-&times;
+
 
 
 
@@ -5290,7 +5263,7 @@ Description: מוכנה להתחיל את המסע? צרי קשר עכשיו ל�
 
 
 
-&times;
+
 
 
 
@@ -5817,7 +5790,7 @@ Description: Shailiro by Tania Avigail - סדנאות להכנת תכשיטים
 
 
 
-&times;
+
 
 
 
@@ -6422,7 +6395,7 @@ Shailiro by Tania Avigail אינה נושאת באחריות לעיכובים ב
 
 
 
-&times;
+
 
 
 

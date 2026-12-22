@@ -83,10 +83,10 @@ Information about WCAG compliance and accessibility features.
 **Total active products: 14**
 
 ### צמיד funny mood
-https://shailiro.co.il/product/tsmyd-funny-mood-6k573v
+https://shailiro.co.il/product/tsmyd-funny-mood-qdr3nw
 - Price: 149.00 ILS
 - Availability: In stock
-- Description: צמיד צבעוני עם פנינת בארוק דגולה ואלמנטים מזהב. צמיד על גומיה לנוחיות מרבית.
+- Description: צמיד צבעוני עם פנינת בארוק גדולה ואלמנטים מזהב. צמיד על גומיה לנוחיות מרבית.
 - Image: https://shailiro.co.il/assets/product-1778332113491-eou0m9.webp
 
 ### מחרוזת Lunar Mist
@@ -97,24 +97,26 @@ https://shailiro.co.il/product/mchrvzt-lunar-mist-huzsv1
 - Image: https://shailiro.co.il/assets/product-1776001268644-jdfkkr.webp
 
 ### צ׳וקר Basic
-https://shailiro.co.il/product/tsvkr-basic-an9co4
+https://shailiro.co.il/product/tsvkr-basic-dv0dt4
 - Price: 120.00 ILS
 - Availability: In stock
+- Description: צ׳וקר חרוזים שחורים עם תליון לב אדום קטן - נגיעה של צבע על בסיס קלאסי. מתאים ליומיום וגם לערב.
 - Image: https://shailiro.co.il/assets/product-enhanced-1773869349745-7on8g.webp
 
 ###  עגיל Bold Drop Small
-https://shailiro.co.il/product/agyl-bold-drop-small-qgz5oi
+https://shailiro.co.il/product/agyl-bold-drop-small-uqces4
 - Price: 89.00 ILS
 - Availability: In stock
 - Category: עגילים
-- Description: פה יהיה תיאור קצר
+- Description: עגילי טיפה זהובים בעיצוב מעוגל ומודגש - נוכחות בלי משקל מיותר.
 - Image: https://shailiro.co.il/assets/product-1774811603978-6qtgo6.webp
 
 ### מחרוזת Green Laguna
-https://shailiro.co.il/product/mchrvzt-green-laguna-t5telz
+https://shailiro.co.il/product/mchrvzt-green-laguna-iunxtv
 - Price: 319.00 ILS
 - Availability: Out of stock
 - Category: שרשראות
+- Description: מחרוזת שלוש שורות בירוק-טורקיז עמוק, עם חרוזים בגדלים משתנים וסוגר מעוטר. שרשרת עם נוכחות, בהשראת לגונה.
 - Image: https://shailiro.co.il/assets/product-enhanced-1773776163083-95sozej.webp
 
 ### עגיל Stardust
@@ -166,10 +168,11 @@ https://shailiro.co.il/product/agyl-compass-awn0ls
 - Image: https://shailiro.co.il/assets/product-1778331799652-qqgla7.webp
 
 ### עגיל Bold Drop Large
-https://shailiro.co.il/product/agyl-bold-drop-large-cr7f31
+https://shailiro.co.il/product/agyl-bold-drop-large-ol6ibx
 - Price: 99.00 ILS
 - Availability: In stock
 - Category: עגילים
+- Description: עגילי טיפה זהובים בעיצוב מודגש - צורה מוארכת וחלולה עם נוכחות, בלי משקל מיותר.
 - Image: https://shailiro.co.il/assets/product-1778331366955-2efpg.webp
 
 ### עגיל Corona

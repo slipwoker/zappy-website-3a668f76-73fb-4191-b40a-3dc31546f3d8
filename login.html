@@ -1343,7 +1343,8 @@ body:has(.zappy-announcement-bar) .navbar:not(.zappy-catalog-menu):not(.mobile-s
     </div>
   <script>
     window.ZAPPY_WEBSITE_ID = "3a668f76-73fb-4191-b40a-3dc31546f3d8";
-    // Preview pages are served by the Zappy server itself (localhost in dev), so use that base.
+    // Preview pages are served by the current Zappy origin, which may be a
+    // remote tunnel/QA host rather than this server's baked SERVER_URL.
     // Deployed sites are static and must call the public Zappy API (never localhost).
     window.ZAPPY_API_BASE = "https://api.zappy5.com"</script>
   
@@ -1397,6 +1398,9 @@ body:has(.zappy-announcement-bar) .navbar:not(.zappy-catalog-menu):not(.mobile-s
   
 
     
+  
+
+    
   <li><a href="/custom-orders">הזמנות מותאמות</a></li><li><a href="/about">אודות</a></li><li><a href="/contact">צור קשר</a></li><li><a href="/shipping-policy" class="nav-link">משלוחים</a></li></ul><div class="nav-ecommerce-icons nav-icons-left"><a href="/login" class="login-link nav-login" title="התחברות"><svg class="login-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></a><a href="#cart" class="cart-link nav-cart" id="cart-drawer-toggle" title="עגלת קניות"><svg class="cart-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg><span class="cart-count">0</span></a><div class="nav-search-box">
     <input type="text" class="nav-search-input" id="nav-search-input" placeholder="חיפוש מוצרים..." autocomplete="off">
     <button class="nav-search-btn" id="nav-search-btn" title="חיפוש">
@@ -1410,7 +1414,8 @@ body:has(.zappy-announcement-bar) .navbar:not(.zappy-catalog-menu):not(.mobile-s
     
   </div>
 </nav>
-<nav class="zappy-catalog-menu rtl" id="zappy-catalog-menu" dir="rtl">
+
+    <nav class="zappy-catalog-menu rtl" id="zappy-catalog-menu" dir="rtl">
       <div class="catalog-menu-container">
         <a href="/products" class="catalog-menu-item catalog-menu-all">כל המוצרים</a>
         <div class="catalog-menu-categories" id="zappy-category-links" dir="rtl" data-zappy-catalog-baked="1"><a href="/category/chains" class="catalog-menu-item" data-category-id="ba132e14-9b45-4971-b2c5-2b09d9ddb404" data-category-slug="chains" dir="rtl">שרשראות</a><a href="/category/earrings" class="catalog-menu-item" data-category-id="1cd70dd0-a67d-4196-97d4-a3d901a9111f" data-category-slug="earrings" dir="rtl">עגילים</a><a href="/category/bracelets" class="catalog-menu-item" data-category-id="6d16b18d-cec7-47ae-ae5d-aed245675d4c" data-category-slug="bracelets" dir="rtl">צמידים</a><a href="/category/rings" class="catalog-menu-item" data-category-id="b7c8533b-725a-408e-9d7e-fc74746ca68b" data-category-slug="rings" dir="rtl">טבעות</a><a href="/category/basic-temporary" class="catalog-menu-item" data-category-id="ac52712f-ef83-402d-926e-547c8a21a4b8" data-category-slug="basic-temporary" dir="rtl">בייסיק אל זמני </a><a href="/category/special-event" class="catalog-menu-item" data-category-id="661865dc-e18b-492f-bbf5-30e0619b3a3a" data-category-slug="special-event" dir="rtl">לאירוע מיוחד</a></div>
@@ -1493,6 +1498,22 @@ body:has(.zappy-announcement-bar) .navbar:not(.zappy-catalog-menu):not(.mobile-s
     <div class="empty-cart">העגלה ריקה</div>
   </div>
   <div class="cart-drawer-footer">
+    <div class="cart-drawer-subtotal zappy-cart-summary-row">
+      <span>סכום ביניים:</span>
+      <span id="cart-drawer-subtotal">₪0</span>
+    </div>
+    <div class="cart-drawer-bundle-discount zappy-cart-summary-row zappy-cart-discount-row">
+      <span>הנחת חבילה:</span>
+      <span id="cart-drawer-bundle-discount">-₪0</span>
+    </div>
+    <div class="cart-drawer-seasonal-discount zappy-cart-summary-row zappy-cart-discount-row">
+      <span>הנחה עונתית:</span>
+      <span id="cart-drawer-seasonal-discount">-₪0</span>
+    </div>
+    <div class="cart-drawer-customer-discount zappy-cart-summary-row zappy-cart-discount-row">
+      <span>הנחת לקוח:</span>
+      <span id="cart-drawer-customer-discount">-₪0</span>
+    </div>
     <div class="cart-drawer-total">
       <span>סה"כ:</span>
       <span id="cart-drawer-total">₪0</span>
@@ -1603,7 +1624,10 @@ body:has(.zappy-announcement-bar) .navbar:not(.zappy-catalog-menu):not(.mobile-s
     }
   })();
   </script>
-  <a href="https://wa.me/[whatsapp_handle]" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg></a>
+
+    
+
+  <a href="https://wa.me/0547803787" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg></a>
 
     <div class="zppb-overlay" id="zppb-overlay">
       <div class="zppb-banner">

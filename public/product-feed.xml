@@ -4,7 +4,7 @@
     <title>Shailiro by Tania Avigail</title>
     <link>https://shailiro.co.il</link>
     <description>Product feed for Shailiro by Tania Avigail</description>
-    <lastBuildDate>Tue, 22 Dec 2026 08:17:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:48:00 GMT</lastBuildDate>
     <item>
       <g:id>e1079a4e-9855-4939-9064-96858417a3b2</g:id>
       <g:title>צמיד funny mood - צהוב</g:title>
@@ -20,6 +20,7 @@
       <g:condition>new</g:condition>
       <g:brand>Shailiro by Tania Avigail</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>צמידים</g:product_type>
     </item>
     <item>
       <g:id>57fdf4bf-4c76-469c-9bd2-ed3c0b711d4a</g:id>
@@ -36,6 +37,7 @@
       <g:condition>new</g:condition>
       <g:brand>Shailiro by Tania Avigail</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>צמידים</g:product_type>
     </item>
     <item>
       <g:id>39d92f37-06e4-4071-8be1-ec98f93767b7</g:id>
@@ -52,6 +54,7 @@
       <g:condition>new</g:condition>
       <g:brand>Shailiro by Tania Avigail</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>צמידים</g:product_type>
     </item>
     <item>
       <g:id>38cd98c8-40a6-4565-9c9d-8c42b1415406</g:id>
@@ -68,12 +71,13 @@
       <g:condition>new</g:condition>
       <g:brand>Shailiro by Tania Avigail</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>צמידים</g:product_type>
     </item>
     <item>
       <g:id>c6f1f950-2703-48e6-bd74-7734a3ab8dfa</g:id>
       <g:title>מחרוזת Lunar Mist</g:title>
       <g:description>מחרוזת פנינים בגוון אפור-כסוף עם תליון פנינת בארוק. ברק עדין ואלמנטים כסף משובצים זרקונים יוצרים אווירה של בוקר ערפילי על פני המים.</g:description>
-      <g:link>https://shailiro.co.il/product/mchrvzt-lunar-mist-huzsv1</g:link>
+      <g:link>https://shailiro.co.il/product/mchrvzt-lunar-mist-84e3kl</g:link>
       <g:image_link>https://shailiro.co.il/assets/product-1776001268644-jdfkkr.webp</g:image_link>
       <g:additional_image_link>https://shailiro.co.il/assets/product-1776001370119-zjvsm9.webp</g:additional_image_link>
       <g:availability>in_stock</g:availability>
@@ -81,18 +85,20 @@
       <g:condition>new</g:condition>
       <g:brand>Shailiro by Tania Avigail</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>שרשראות</g:product_type>
     </item>
     <item>
       <g:id>d6561dd2-5630-45dd-8a93-d4733bcfb0d6</g:id>
       <g:title>צ׳וקר Basic</g:title>
       <g:description>צ׳וקר בעבודת יד מחרוזים שחורים מבריקים, ובמרכזו תליון לב אדום קטן במסגרת זהובה. השילוב של שחור, אדום וזהב נותן מראה נקי עם אופי - כזה שהולך עם חולצה לבנה, שמלה שחורה וכל מה שביניהן. סוגר לובסטר עם שרשרת הארכה להתאמת האורך.</g:description>
-      <g:link>https://shailiro.co.il/product/tsvkr-basic-dv0dt4</g:link>
+      <g:link>https://shailiro.co.il/product/tsvkr-basic-ilgx38</g:link>
       <g:image_link>https://shailiro.co.il/assets/product-enhanced-1773869349745-7on8g.webp</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>120.00 ILS</g:price>
       <g:condition>new</g:condition>
       <g:brand>Shailiro by Tania Avigail</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>שרשראות</g:product_type>
     </item>
     <item>
       <g:id>fcb86643-553c-4116-a5b1-54016a51ac71</g:id>

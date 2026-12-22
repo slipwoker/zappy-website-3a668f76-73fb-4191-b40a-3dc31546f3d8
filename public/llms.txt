@@ -86,20 +86,23 @@ Information about WCAG compliance and accessibility features.
 https://shailiro.co.il/product/tsmyd-funny-mood-qdr3nw
 - Price: 149.00 ILS
 - Availability: In stock
+- Category: צמידים
 - Description: צמיד צבעוני עם פנינת בארוק גדולה ואלמנטים מזהב. צמיד על גומיה לנוחיות מרבית.
 - Image: https://shailiro.co.il/assets/product-1778332113491-eou0m9.webp
 
 ### מחרוזת Lunar Mist
-https://shailiro.co.il/product/mchrvzt-lunar-mist-huzsv1
+https://shailiro.co.il/product/mchrvzt-lunar-mist-84e3kl
 - Price: 350.00 ILS
 - Availability: In stock
+- Category: שרשראות
 - Description: מחרוזת פנינים בגוון אפור-כסוף עם תליון פנינת בארוק. ברק עדין ואלמנטים כסף משובצים זרקונים יוצרים אווירה של בוקר ערפילי על פני המים.
 - Image: https://shailiro.co.il/assets/product-1776001268644-jdfkkr.webp
 
 ### צ׳וקר Basic
-https://shailiro.co.il/product/tsvkr-basic-dv0dt4
+https://shailiro.co.il/product/tsvkr-basic-ilgx38
 - Price: 120.00 ILS
 - Availability: In stock
+- Category: שרשראות
 - Description: צ׳וקר חרוזים שחורים עם תליון לב אדום קטן - נגיעה של צבע על בסיס קלאסי. מתאים ליומיום וגם לערב.
 - Image: https://shailiro.co.il/assets/product-enhanced-1773869349745-7on8g.webp
 

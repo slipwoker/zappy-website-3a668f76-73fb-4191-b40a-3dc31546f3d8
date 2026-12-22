@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-22T08:17:20.668Z",
+  "generated_at": "2026-12-22T08:48:00.817Z",
   "base_url": "https://shailiro.co.il",
   "currency": "ILS",
   "count": 14,
@@ -27,12 +27,14 @@
       "in_stock": true,
       "stock_status": "in_stock",
       "url": "https://shailiro.co.il/product/tsmyd-funny-mood-qdr3nw",
-      "categories": [],
-      "updated_at": "2026-12-22T06:51:06.413Z"
+      "categories": [
+        "צמידים"
+      ],
+      "updated_at": "2026-12-22T08:18:21.702Z"
     },
     {
       "id": "c6f1f950-2703-48e6-bd74-7734a3ab8dfa",
-      "slug": "mchrvzt-lunar-mist-huzsv1",
+      "slug": "mchrvzt-lunar-mist-84e3kl",
       "name": "מחרוזת Lunar Mist",
       "name_translations": {},
       "description": "",
@@ -49,13 +51,15 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://shailiro.co.il/product/mchrvzt-lunar-mist-huzsv1",
-      "categories": [],
-      "updated_at": "2026-04-12T13:43:42.106Z"
+      "url": "https://shailiro.co.il/product/mchrvzt-lunar-mist-84e3kl",
+      "categories": [
+        "שרשראות"
+      ],
+      "updated_at": "2026-12-22T08:40:29.876Z"
     },
     {
       "id": "d6561dd2-5630-45dd-8a93-d4733bcfb0d6",
-      "slug": "tsvkr-basic-dv0dt4",
+      "slug": "tsvkr-basic-ilgx38",
       "name": "צ׳וקר Basic",
       "name_translations": {},
       "description": "<p>צ׳וקר בעבודת יד מחרוזים שחורים מבריקים, ובמרכזו תליון לב אדום קטן במסגרת זהובה. השילוב של שחור, אדום וזהב נותן מראה נקי עם אופי - כזה שהולך עם חולצה לבנה, שמלה שחורה וכל מה שביניהן.</p><p>סוגר לובסטר עם שרשרת הארכה להתאמת האורך.</p>",
@@ -71,9 +75,12 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://shailiro.co.il/product/tsvkr-basic-dv0dt4",
-      "categories": [],
-      "updated_at": "2026-12-22T06:55:27.669Z"
+      "url": "https://shailiro.co.il/product/tsvkr-basic-ilgx38",
+      "categories": [
+        "שרשראות",
+        "בייסיק אל זמני "
+      ],
+      "updated_at": "2026-12-22T08:40:49.583Z"
     },
     {
       "id": "6a35db0a-91b0-489b-bcae-b93866ef9928",
